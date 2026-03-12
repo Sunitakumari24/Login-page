@@ -1,0 +1,12 @@
+{
+  "name": "loginpage-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for login page application",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -o",
+    "start": "npx http-server -p 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
